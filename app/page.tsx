@@ -73,12 +73,12 @@ export default function Home() {
           </h2>
 {/*           {countdown !== null && <p id="countdown">{countdown}</p>} */}
 
-          <h1>Status: IF the new telescope is in place by then.  Currently there is no telescope in the dome while we are completing an upgrade.</h1>
-          <h1><b>LOCATION:</b> Back at the Lynch Observatory on the roof of Curtis</h1>
+          {/* <h1>Status: IF the new telescope is in place by then.  Currently there is no telescope in the dome while we are completing an upgrade.</h1>
+          <h1><b>LOCATION:</b> Back at the Lynch Observatory on the roof of Curtis</h1> */}
           <br />
           {/* Fix this with updated date function, pull first 3 dates from the list */}
           <h1><b>Tenative Upcoming Dates:</b></h1>
-          <h1>None until further notice.  Hopefully November and December (and maybe February). <br></br> Note that except February we are unlikely to host open houses in 2027 until October.</h1>
+          <h1>Hopefully as usual, but this site may not be updated regularly as the maintainer is away on sabbatical</h1>
           {/* <ul>
             <li>Wed, Oct 7th 8:30-10:00pm</li>
           </ul> */}
